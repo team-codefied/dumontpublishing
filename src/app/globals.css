@@ -15,8 +15,21 @@
   --color-gold-pale: #d9c79f;
   --color-charcoal: #2a2c2f;
 
+  /* Homepage palette (from the homepage design) */
+  --color-cream: #f6f1e7;
+  --color-snow: #fffdf8;
+  --color-ink: #1b2433;
+  --color-wine: #7a2430;
+  --color-wine-deep: #561820;
+  --color-sand: #d8cfbc;
+  --color-parchment: #ede4d2;
+  --color-champagne: #e3c9a0;
+  --color-prose: #3a4150;
+  --color-muted: #4a4f5a;
+
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
   --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-garamond: var(--font-eb), "EB Garamond", Georgia, serif;
 
   --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-smooth: cubic-bezier(0.65, 0, 0.35, 1);
@@ -745,4 +758,9 @@ html.motion [data-inview="true"] .footer-rise {
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 1px currentColor;
   font-style: italic;
+}
+
+/* The homepage design is flat: no paper grain behind it. */
+body:has(.home-root)::before {
+  display: none;
 }

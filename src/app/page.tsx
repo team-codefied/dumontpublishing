@@ -1,15 +1,11 @@
 import type { Metadata } from "next";
-import { Hero } from "@/components/home/Hero";
-import { BrandIntro } from "@/components/home/BrandIntro";
-import { ServicesIndex } from "@/components/home/ServicesIndex";
-import { WhyChoose } from "@/components/home/WhyChoose";
-import { ProcessRail } from "@/components/home/ProcessRail";
-import { Genres } from "@/components/home/Genres";
-import { PortfolioShelf } from "@/components/home/PortfolioShelf";
-import { HomeFaqs, Insights } from "@/components/home/Closing";
-import { CtaBand } from "@/components/ui/CtaBand";
-import { Marquee } from "@/components/ui/Marquee";
-import { home, site } from "@/content/site";
+import { About, Faq } from "@/components/landing/AboutFaq";
+import { Consult, LandingFooter } from "@/components/landing/Consult";
+import { Distribution, Hero } from "@/components/landing/Hero";
+import { Hybrid, Paths, QuoteBand } from "@/components/landing/Hybrid";
+import { LandingHeader } from "@/components/landing/LandingHeader";
+import { BooksShowcase, Process } from "@/components/landing/Showcase";
+import { home } from "@/content/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -18,28 +14,25 @@ export const metadata: Metadata = pageMetadata({
   path: "/",
 });
 
+/**
+ * The homepage follows the "Dumont Publishing — Homepage Mockup" design and
+ * brings its own header and footer (the site-wide ones step aside on "/").
+ */
 export default function HomePage() {
   return (
-    <>
+    <div className="home-root bg-cream font-garamond text-[1.125rem] leading-[1.6] text-ink">
+      <LandingHeader />
       <Hero />
-      <Marquee
-        items={site.alternativeTaglines}
-        className="bg-navy py-6 font-display text-[clamp(1.6rem,2.6vw,2.6rem)] text-ivory italic"
-      />
-      <BrandIntro />
-      <ServicesIndex />
-      <WhyChoose />
-      <ProcessRail />
-      <Genres />
-      <PortfolioShelf />
-      <Insights />
-      <HomeFaqs />
-      <CtaBand
-        title={home.finalCta.title}
-        accent="Deserves to Be Told."
-        text={home.finalCta.text}
-        cta={home.finalCta.cta}
-      />
-    </>
+      <Distribution />
+      <Hybrid />
+      <Paths />
+      <QuoteBand />
+      <Process />
+      <BooksShowcase />
+      <About />
+      <Faq />
+      <Consult />
+      <LandingFooter />
+    </div>
   );
 }

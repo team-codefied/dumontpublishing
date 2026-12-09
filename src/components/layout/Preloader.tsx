@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 import gsap from "gsap";
 import { markReady } from "@/lib/ready";
 import { site } from "@/content/site";
@@ -12,11 +13,14 @@ import { site } from "@/content/site";
  */
 export function Preloader() {
   const ref = useRef<HTMLDivElement>(null);
+  const pathname = usePathname();
+  // The homepage has its own, quieter opening: only play the intro elsewhere.
+  const onHome = useRef(pathname === "/");
 
   useEffect(() => {
     const el = ref.current;
     const html = document.documentElement;
-    if (!el || !html.classList.contains("motion")) {
+    if (onHome.current || !el || !html.classList.contains("motion")) {
       html.classList.add("is-loaded");
       markReady();
       return;
@@ -41,6 +45,8 @@ export function Preloader() {
 
     return () => ctx.revert();
   }, []);
+
+  if (pathname === "/") return null;
 
   return (
     <div

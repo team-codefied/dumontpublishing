@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Cormorant_Garamond, EB_Garamond, Inter } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Preloader } from "@/components/layout/Preloader";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
+import { HideOnHome } from "@/components/layout/HideOnHome";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { home, site } from "@/content/site";
@@ -14,6 +15,14 @@ const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin"],
   weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  display: "swap",
+});
+
+const ebGaramond = EB_Garamond({
+  variable: "--font-eb",
+  subsets: ["latin"],
+  weight: ["400", "500"],
   style: ["normal", "italic"],
   display: "swap",
 });
@@ -46,7 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en-GB"
       suppressHydrationWarning
-      className={`${cormorant.variable} ${inter.variable} antialiased`}
+      className={`${cormorant.variable} ${inter.variable} ${ebGaramond.variable} antialiased`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: motionGate }} />
@@ -61,12 +70,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <Preloader />
         <SmoothScroll />
-        <SiteChrome />
-        <Header />
+        <HideOnHome>
+          <SiteChrome />
+          <Header />
+        </HideOnHome>
         <main id="main" className="relative z-2">
           {children}
         </main>
-        <Footer />
+        <HideOnHome>
+          <Footer />
+        </HideOnHome>
         <JsonLd data={[organizationJsonLd, websiteJsonLd]} />
       </body>
     </html>

@@ -1,8 +1,16 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 import { initMotion } from "@/lib/motion";
 import { isReady, whenReady } from "@/lib/ready";
+
+/**
+ * The route shown by the previous page view. The curtain plays only when the
+ * route actually changes, so a first load — or React remounting the template
+ * for the same route — never triggers it.
+ */
+let lastPath: string | null = null;
 
 /**
  * Mounted by app/template.tsx, so it runs afresh for every page view:
@@ -14,11 +22,14 @@ export function PageMotion({ children }: { children: React.ReactNode }) {
   const curtainRef = useRef<HTMLDivElement>(null);
 
   /* On in-site navigation (not the first load) a navy leaf wipes the new page in. */
+  const pathname = usePathname();
   useLayoutEffect(() => {
-    if (isReady() && document.documentElement.classList.contains("motion")) {
+    const changed = lastPath !== null && lastPath !== pathname;
+    lastPath = pathname;
+    if (changed && document.documentElement.classList.contains("motion")) {
       curtainRef.current?.classList.add("is-playing");
     }
-  }, []);
+  }, [pathname]);
 
   useEffect(() => {
     const root = ref.current;
