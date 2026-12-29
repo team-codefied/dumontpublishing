@@ -28,7 +28,10 @@ import { pageMetadata, serviceJsonLd } from "@/lib/seo";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return services.map((service) => ({ service: service.slug }));
+  // The other nine service pages are the redesigned static routes; this route now serves Ghostwriting.
+  return services
+    .filter((service) => service.slug === "ghostwriting-services")
+    .map((service) => ({ service: service.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/[service]">): Promise<Metadata> {
@@ -51,7 +54,8 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
   const category = getCategory(service.categoryId);
   const related = service.related.map((s) => getService(s)!);
   // Names of this page's offerings, set as a band of moving type.
-  const offerings = service.blocks.find((block) => block.type === "solutions")?.items.map((item) => item.name) ?? [];
+  const offerings =
+    service.blocks.find((block) => block.type === "solutions")?.items.map((item) => item.name) ?? [];
   const stripItems = extras.platforms ?? offerings;
 
   return (
@@ -136,9 +140,20 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
           <ul className={`mt-10 grid gap-x-10 ${related.length > 2 ? "lg:grid-cols-3" : "lg:grid-cols-2"}`}>
             {related.map((item, index) => (
               <li key={item.slug} className="relative">
-                <span data-line data-delay={index * 0.1} className="absolute inset-x-0 top-0 h-px bg-navy/25" />
-                <Link href={`/${item.slug}/`} data-fade data-delay={index * 0.1} className="group block py-8 text-navy">
-                  <span className="eyebrow text-[0.68rem] text-gold-ink">{getCategory(item.categoryId).name}</span>
+                <span
+                  data-line
+                  data-delay={index * 0.1}
+                  className="absolute inset-x-0 top-0 h-px bg-navy/25"
+                />
+                <Link
+                  href={`/${item.slug}/`}
+                  data-fade
+                  data-delay={index * 0.1}
+                  className="group block py-8 text-navy"
+                >
+                  <span className="eyebrow text-[0.68rem] text-gold-ink">
+                    {getCategory(item.categoryId).name}
+                  </span>
                   <span className="mt-3 flex items-start justify-between gap-6">
                     <span className="display-2 text-balance transition-transform duration-700 ease-expo group-hover:translate-x-2">
                       {item.label}

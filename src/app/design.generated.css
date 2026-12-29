@@ -1,0 +1,36 @@
+.dp{margin:0;background:#1b2433}
+.dp a{color:#7a2430}
+.dp a:hover{color:#551822}
+.dp .nav a{color:#1b2433;text-decoration:none}
+.dp .nav a:hover{color:#7a2430}
+.dp .foot a{color:#b9b2a3;text-decoration:none}
+.dp .foot a:hover{color:#fbf7ee}
+.dp .onink a{color:#e3c9a0}
+.dp .onink a:hover{color:#fbf7ee}
+.dp .btn:hover{filter:brightness(1.14)}
+.dp .cmp tbody tr:last-child th,.dp .cmp tbody tr:last-child td{border-bottom:0}
+.dp summary::-webkit-details-marker{display:none}
+.dp details[open] .faq-ic{transform:rotate(45deg)}
+.dp .svc{transition:background-color .2s}
+.dp .svc:hover{background:#f5efe2}
+.dp .svc-go{color:#7a2430;border:1px solid #c9bfa9;transition:background-color .2s,color .2s}
+.dp .svc:hover .svc-go,.dp .svc-go:hover{background:#7a2430;border-color:#7a2430;color:#fbf7ee}
+@media (prefers-reduced-motion: reduce){.dp .svc,.dp .svc-go{transition:none}}
+.dp a:focus-visible,.dp button:focus-visible,.dp input:focus-visible,.dp select:focus-visible,.dp textarea:focus-visible{outline:2px solid #7a2430;outline-offset:2px}
+.dp .led tbody tr:last-child th,.dp .led tbody tr:last-child td{border-bottom:0}
+.dp .covers{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:36px 24px}
+@media (max-width:900px){.dp .covers{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:480px){.dp .covers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dp .ep{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.dp .ep-sheet{display:grid;grid-template-columns:minmax(0,1fr) 108px;column-gap:24px}
+.dp .ep-panel{padding:34px 40px 0}
+@media (max-width:760px){.dp .ep{grid-template-columns:1fr;gap:28px}}
+@media (max-width:480px){.dp .ep-panel{padding:28px 18px 0}.dp .ep-sheet{grid-template-columns:minmax(0,1fr) 84px;column-gap:18px}}
+.dp .cv-list li+li::before{content:"";flex:none;width:5px;height:5px;margin-right:16px;background:#a0762a;transform:rotate(45deg)}
+.dp .fm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+@media (max-width:1000px){.dp .fm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.dp .fm{grid-template-columns:1fr}}
+.dp .pc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.dp .pc-art{height:208px}
+@media (max-width:760px){.dp .pc{grid-template-columns:1fr;gap:28px}}
+@media (max-width:420px){.dp .pc-art{height:170px}}

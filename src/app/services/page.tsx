@@ -53,7 +53,11 @@ export default function ServicesPage() {
                   <ul className="mt-12">
                     {pages.map((service, i) => (
                       <li key={service.slug} className="relative">
-                        <span data-line data-delay={i * 0.1} className="absolute inset-x-0 top-0 h-px bg-navy/25" />
+                        <span
+                          data-line
+                          data-delay={i * 0.1}
+                          className="absolute inset-x-0 top-0 h-px bg-navy/25"
+                        />
                         <Link
                           href={`/${service.slug}/`}
                           data-fade

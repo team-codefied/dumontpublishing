@@ -35,7 +35,11 @@ export default function BlogPage() {
               const service = getService(topic.service)!;
               return (
                 <li key={topic.name} className="relative">
-                  <span data-line data-delay={(index % 3) * 0.1} className="absolute inset-x-0 top-0 h-px bg-navy/25" />
+                  <span
+                    data-line
+                    data-delay={(index % 3) * 0.1}
+                    className="absolute inset-x-0 top-0 h-px bg-navy/25"
+                  />
                   <Link
                     href={`/${service.slug}/`}
                     data-fade
@@ -43,7 +47,9 @@ export default function BlogPage() {
                     className="group flex h-full flex-col pt-7 pb-12 text-navy"
                   >
                     <span className="flex items-start justify-between">
-                      <span className="folio text-lg text-gold-ink">{String(index + 1).padStart(2, "0")}</span>
+                      <span className="folio text-lg text-gold-ink">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
                       <ArrowUpRight
                         aria-hidden
                         strokeWidth={1.25}
@@ -53,7 +59,9 @@ export default function BlogPage() {
                     <h2 className="display-2 mt-6 transition-transform duration-700 ease-expo group-hover:translate-x-2">
                       {topic.name}
                     </h2>
-                    <p className="mt-4 max-w-xs text-[0.975rem] leading-relaxed text-charcoal/75">{topic.text}</p>
+                    <p className="mt-4 max-w-xs text-[0.975rem] leading-relaxed text-charcoal/75">
+                      {topic.text}
+                    </p>
                     <span className="eyebrow mt-6 text-[0.68rem] text-gold-ink">{service.label}</span>
                   </Link>
                 </li>

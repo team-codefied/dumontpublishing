@@ -14,12 +14,13 @@ export const siteUrl = (
 
 export const absoluteUrl = (path = "/") => `${siteUrl}${path}`;
 
-type PageMeta = { title: string; description?: string; path: string };
+type PageMeta = { title: string; description?: string; path: string; keywords?: string[] };
 
-export function pageMetadata({ title, description, path }: PageMeta): Metadata {
+export function pageMetadata({ title, description, path, keywords }: PageMeta): Metadata {
   return {
     title: { absolute: title },
     description,
+    keywords,
     alternates: { canonical: path },
     openGraph: {
       type: "website",

@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import gsap from "gsap";
+import { isDesignPath } from "@/lib/designPaths";
 import { markReady } from "@/lib/ready";
 import { site } from "@/content/site";
 
@@ -14,8 +15,8 @@ import { site } from "@/content/site";
 export function Preloader() {
   const ref = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
-  // The homepage has its own, quieter opening: only play the intro elsewhere.
-  const onHome = useRef(pathname === "/");
+  // The redesigned pages have no intro: only play it on the older pages.
+  const onHome = useRef(isDesignPath(pathname));
 
   useEffect(() => {
     const el = ref.current;
@@ -46,7 +47,7 @@ export function Preloader() {
     return () => ctx.revert();
   }, []);
 
-  if (pathname === "/") return null;
+  if (isDesignPath(pathname)) return null;
 
   return (
     <div

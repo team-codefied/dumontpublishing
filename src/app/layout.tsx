@@ -4,12 +4,15 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Preloader } from "@/components/layout/Preloader";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
-import { HideOnHome } from "@/components/layout/HideOnHome";
+import { HideOnDesign } from "@/components/layout/HideOnDesign";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { home, site } from "@/content/site";
 import { organizationJsonLd, siteUrl, websiteJsonLd } from "@/lib/seo";
 import "./globals.css";
+// After globals.css on purpose: the design stylesheet must win ties with the older pages' rules.
+import "./design.css";
+import "./design.generated.css";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -70,16 +73,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <Preloader />
         <SmoothScroll />
-        <HideOnHome>
+        <HideOnDesign>
           <SiteChrome />
           <Header />
-        </HideOnHome>
+        </HideOnDesign>
         <main id="main" className="relative z-2">
           {children}
         </main>
-        <HideOnHome>
+        <HideOnDesign>
           <Footer />
-        </HideOnHome>
+        </HideOnDesign>
         <JsonLd data={[organizationJsonLd, websiteJsonLd]} />
       </body>
     </html>

@@ -49,7 +49,10 @@ export default function AboutPage() {
           </div>
           <div className="relative lg:col-span-5 lg:col-start-8">
             <div className="relative mx-auto w-[70%] max-w-[24rem] lg:mx-0 lg:ml-auto lg:w-[80%]">
-              <figure data-clip className="overflow-hidden shadow-[1.5rem_2rem_4rem_-1.5rem_rgb(15_33_49/0.45)]">
+              <figure
+                data-clip
+                className="overflow-hidden shadow-[1.5rem_2rem_4rem_-1.5rem_rgb(15_33_49/0.45)]"
+              >
                 <Image
                   src={coverSrc(storyCovers[0].slug)}
                   alt={coverAlt(storyCovers[0])}
@@ -60,7 +63,11 @@ export default function AboutPage() {
                 />
               </figure>
               <div data-parallax="0.35" className="absolute bottom-[-10%] -left-[30%] w-[48%]">
-                <figure data-clip data-delay="0.25" className="overflow-hidden shadow-[1rem_1.4rem_3rem_-1rem_rgb(15_33_49/0.55)]">
+                <figure
+                  data-clip
+                  data-delay="0.25"
+                  className="overflow-hidden shadow-[1rem_1.4rem_3rem_-1rem_rgb(15_33_49/0.55)]"
+                >
                   <Image
                     src={coverSrc(storyCovers[1].slug)}
                     alt={coverAlt(storyCovers[1])}
@@ -88,12 +95,7 @@ export default function AboutPage() {
               <SectionLabel folio={item.folio} tone="light">
                 {item.label}
               </SectionLabel>
-              <Words
-                as="h2"
-                text={item.text}
-                stagger={0.07}
-                className="display-1 mt-8 text-balance italic"
-              />
+              <Words as="h2" text={item.text} stagger={0.07} className="display-1 mt-8 text-balance italic" />
             </div>
           ))}
         </div>
@@ -112,7 +114,10 @@ export default function AboutPage() {
             />
           </div>
           <div className="lg:col-span-6 lg:col-start-7 lg:pt-16">
-            <p data-fade className="font-display text-[clamp(1.4rem,1vw+1.1rem,1.8rem)] leading-[1.4] text-navy">
+            <p
+              data-fade
+              className="font-display text-[clamp(1.4rem,1vw+1.1rem,1.8rem)] leading-[1.4] text-navy"
+            >
               {home.why.text}
             </p>
           </div>
@@ -134,11 +139,17 @@ export default function AboutPage() {
           <ul className="mt-16 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
             {categories.map((category, index) => (
               <li key={category.id} className="relative pt-7 pb-12">
-                <span data-line data-delay={(index % 3) * 0.1} className="absolute inset-x-0 top-0 h-px bg-navy/25" />
+                <span
+                  data-line
+                  data-delay={(index % 3) * 0.1}
+                  className="absolute inset-x-0 top-0 h-px bg-navy/25"
+                />
                 <div data-fade data-delay={(index % 3) * 0.1 + 0.1}>
                   <span className="folio text-lg text-gold-ink">{String(index + 1).padStart(2, "0")}</span>
                   <h3 className="display-3 mt-3 text-navy">{category.name}</h3>
-                  <p className="mt-3 text-[0.975rem] leading-relaxed text-charcoal/75">{category.description}</p>
+                  <p className="mt-3 text-[0.975rem] leading-relaxed text-charcoal/75">
+                    {category.description}
+                  </p>
                   <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
                     {servicesInCategory(category.id).map((service) => (
                       <li key={service.slug}>

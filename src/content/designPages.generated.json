@@ -1,0 +1,115 @@
+[
+  {
+    "file": "home.html",
+    "out": "home",
+    "comp": "HomePage",
+    "title": "Dumont Publishing | Book Publishing Company",
+    "description": "",
+    "h1": "The standards of a traditional publisher. The royalties of self-publishing."
+  },
+  {
+    "file": "self-publishing.html",
+    "out": "self-publishing",
+    "comp": "SelfPublishingPage",
+    "title": "Self-Publishing Services | Dumont Publishing",
+    "description": "Editing, cover design, formatting and publishing setup for 1 fixed fee. You publish in your own accounts and keep 100% of your rights and royalties.",
+    "h1": "Publish in your own name. Keep 100% of your royalties."
+  },
+  {
+    "file": "book-writing-services.html",
+    "out": "book-writing-services",
+    "comp": "BookWritingPage",
+    "title": "Book Writing Services | Dumont Publishing",
+    "description": "Turn your idea, notes or unfinished draft into a complete manuscript written in your voice. Fiction, nonfiction, memoir, business and children's books.",
+    "h1": "Book writing that sounds like you wrote it",
+    "primary": "book writing services"
+  },
+  {
+    "file": "book-publishing-services.html",
+    "out": "book-publishing-services",
+    "comp": "BookPublishingPage",
+    "title": "Book Publishing Services | Dumont Publishing",
+    "description": "eBook, paperback and hardcover publishing. We handle ISBNs, metadata, files and submission to Amazon KDP and IngramSpark, and you approve every step.",
+    "h1": "Book publishing, from finished manuscript to release day",
+    "primary": "book publishing services",
+    "secondary": "publish a book, Amazon KDP publishing, eBook publishing, paperback publishing, hardcover publishing, ISBN and metadata",
+    "category": "01 Writing & Publishing"
+  },
+  {
+    "file": "book-editing-proofreading-services.html",
+    "out": "book-editing-proofreading-services",
+    "comp": "BookEditingPage",
+    "title": "Book Editing and Proofreading Services | Dumont Publishing",
+    "description": "Developmental, line and copy editing plus proofreading for fiction and nonfiction. We assess your manuscript first, and you decide which changes to keep.",
+    "h1": "Book editing and proofreading, from the big picture to the last comma",
+    "primary": "book editing and proofreading services",
+    "secondary": "book editing services, proofreading services, developmental editing, line editing, copyediting, manuscript editing",
+    "category": "02 Editing"
+  },
+  {
+    "file": "book-cover-design-services.html",
+    "out": "book-cover-design-services",
+    "comp": "BookCoverDesignPage",
+    "title": "Book Cover Design Services | Dumont Publishing",
+    "description": "Book cover design for eBook, paperback and hardcover. Genre-led concepts, revisions guided by your feedback, and print and digital files for every edition.",
+    "h1": "Book cover design that works on a shelf, a screen and a thumbnail",
+    "primary": "book cover design services",
+    "secondary": "book cover design, eBook cover design, paperback cover design, hardcover cover design, book series design, custom book covers",
+    "category": "03 Book Design"
+  },
+  {
+    "file": "book-formatting-typesetting-services.html",
+    "out": "book-formatting-typesetting-services",
+    "comp": "BookFormattingPage",
+    "title": "Book Formatting and Typesetting Services | Dumont Publishing",
+    "description": "Book formatting and typesetting for paperback, hardcover and eBook. You review a proof, and files are prepared for Amazon KDP and IngramSpark.",
+    "h1": "Book formatting and typesetting that readers never notice",
+    "primary": "book formatting and typesetting services",
+    "secondary": "book formatting services, book typesetting, eBook formatting, paperback formatting, interior book design, KDP formatting",
+    "category": "03 Book Design"
+  },
+  {
+    "file": "book-printing-services.html",
+    "out": "book-printing-services",
+    "comp": "BookPrintingPage",
+    "title": "Book Printing Services | Dumont Publishing",
+    "description": "Book printing for paperback, hardcover and illustrated editions. Files checked, a proof for your approval, and short or larger runs to suit your project.",
+    "h1": "Book printing that puts finished copies in your hands",
+    "primary": "book printing services",
+    "secondary": "paperback printing, hardcover printing, children's book printing, full-colour book printing, short-run book printing, print-ready files",
+    "category": "04 Printing"
+  },
+  {
+    "file": "book-marketing-services.html",
+    "out": "book-marketing-services",
+    "comp": "BookMarketingPage",
+    "title": "Book Marketing Services | Dumont Publishing",
+    "description": "Book marketing for authors: launch plans, author branding, social media, Amazon listing support and review outreach, with honest reporting.",
+    "h1": "Book marketing that helps the right readers find your book",
+    "primary": "book marketing services",
+    "secondary": "book launch marketing, author branding, social media book marketing, Amazon book marketing, book promotion, book review outreach",
+    "category": "05 Marketing & Audio"
+  },
+  {
+    "file": "audiobook-production-publishing.html",
+    "out": "audiobook-production-publishing",
+    "comp": "AudiobookProductionPage",
+    "title": "Audiobook Production Services | Dumont Publishing",
+    "description": "Audiobook production for authors: a voice chosen with you, script preparation, recording, editing and mastering, prepared for Audible and Spotify.",
+    "h1": "Audiobook production that gives your book a voice",
+    "primary": "audiobook production services",
+    "secondary": "audiobook narration, audiobook publishing, AI audiobook narration, audiobook editing and mastering, turn a book into an audiobook",
+    "category": "05 Marketing & Audio"
+  },
+  {
+    "file": "book-distribution-services.html",
+    "out": "book-distribution-services",
+    "comp": "BookDistributionPage",
+    "title": "Book Distribution Services | Dumont Publishing",
+    "description": "Book distribution for print and eBook editions: suitable channels, metadata, pricing and territories set up with you, and listings checked after setup.",
+    "h1": "Book distribution that puts your book where readers already shop",
+    "primary": "book distribution services",
+    "secondary": "book distribution for authors, eBook distribution, print book distribution, international book distribution, Amazon book distribution",
+    "category": "05 Marketing & Audio"
+  }
+]
