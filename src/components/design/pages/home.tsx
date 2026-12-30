@@ -2,6 +2,8 @@
 // design's own, so a changed design can be re-applied by regenerating this file.
 import Link from "next/link";
 import { Img } from "@/components/design/Img";
+import { PhysicalBook } from "@/components/design/PhysicalBook";
+import { DistributionMarquee } from "@/components/design/DistributionMarquee";
 import { QuoteForm, SubmitButton, FormStatus } from "@/components/design/QuoteForm";
 import { css } from "@/lib/css";
 import { DesignFooter } from "@/components/design/DesignFooter";
@@ -19,10 +21,23 @@ export function HomePage() {
         Hybrid publishing · Selective by design · You keep your rights and earn higher royalties
       </div>
       <DesignHeader quoteHref="#consult" />
-      <section id="top" className="onink" style={css("background: #1b2433; color: #fbf7ee")}>
+      <section
+        id="top"
+        className="onink"
+        style={css("position: relative; overflow: hidden; background: #1b2433; color: #fbf7ee")}
+      >
+        <Img
+          name="band-library"
+          alt=""
+          priority
+          style={css(
+            "position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%",
+          )}
+        />
+        <div style={css("position: absolute; inset: 0; background: rgba(27, 36, 51, 0.88)")}></div>
         <div
           style={css(
-            "max-width: 1200px; margin: 0 auto; padding: 76px 24px 84px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px",
+            "position: relative; max-width: 1200px; margin: 0 auto; padding: 76px 24px 84px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px",
           )}
         >
           <div style={css("flex: 999 1 520px; min-width: 0")}>
@@ -246,61 +261,7 @@ export function HomePage() {
           </QuoteForm>
         </div>
       </section>
-      <div style={css("background: #fffdf8; border-bottom: 1px solid #d8cfbc")}>
-        <div
-          style={css(
-            "max-width: 1200px; margin: 0 auto; padding: 24px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 36px",
-          )}
-        >
-          <span
-            style={css("font-size: 13px; letter-spacing: 2.3px; text-transform: uppercase; color: #7a2430")}
-          >
-            Distributed through
-          </span>{" "}
-          <span
-            style={css(
-              "font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 23px",
-            )}
-          >
-            Amazon
-          </span>{" "}
-          <span
-            style={css(
-              "font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 23px",
-            )}
-          >
-            IngramSpark
-          </span>{" "}
-          <span
-            style={css(
-              "font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 23px",
-            )}
-          >
-            {"Barnes & Noble"}
-          </span>{" "}
-          <span
-            style={css(
-              "font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 23px",
-            )}
-          >
-            Apple Books
-          </span>{" "}
-          <span
-            style={css(
-              "font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 23px",
-            )}
-          >
-            Kobo
-          </span>{" "}
-          <span
-            style={css(
-              "font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 23px",
-            )}
-          >
-            Audible
-          </span>
-        </div>
-      </div>
+      <DistributionMarquee />
       <section
         id="hybrid"
         style={css("max-width: 1200px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box")}
@@ -326,14 +287,14 @@ export function HomePage() {
               hold us to a published standard.
             </p>
           </div>
-          <div style={css("flex: 1 1 380px; max-width: 500px; min-width: 0")}>
-            <Img
-              name="open-book"
-              alt="An open book suspended in mid-air between stacks of old books in a dim bookshop"
-              style={css(
-                "display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 69%; border: 1px solid #d8cfbc; border-radius: 2px; box-sizing: border-box",
-              )}
-            />
+          <div
+            style={css(
+              "flex: 1 1 380px; max-width: 500px; min-width: 0; display: flex; justify-content: center; padding: 48px 24px 56px; background: #ede4d2; border: 1px solid #d8cfbc; border-radius: 2px; box-sizing: border-box",
+            )}
+          >
+            <div style={css("width: min(260px, 70%)")}>
+              <PhysicalBook slug="complete-guide-to-bonsai" sizes="260px" />
+            </div>
           </div>
         </div>
         <p
@@ -1288,7 +1249,9 @@ export function HomePage() {
               >
                 The Last Echo
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Daniel R. Carmichael · Science Fiction</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
+                Daniel R. Carmichael · Science Fiction
+              </p>
             </div>
             <div>
               <Img
@@ -1305,9 +1268,7 @@ export function HomePage() {
               >
                 The Harbor Murder
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
-                {"Daniel Creed · Mystery"}
-              </p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>{"Daniel Creed · Mystery"}</p>
             </div>
             <div>
               <Img
@@ -1324,7 +1285,9 @@ export function HomePage() {
               >
                 The Butterfly Effect
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Ella Marlowe · Poetry Collection</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
+                Ella Marlowe · Poetry Collection
+              </p>
             </div>
             <div>
               <Img
@@ -1375,7 +1338,9 @@ export function HomePage() {
               >
                 Echoes of Home
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Lucas Meyer · Historical Fiction</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
+                Lucas Meyer · Historical Fiction
+              </p>
             </div>
             <div>
               <Img
@@ -1392,9 +1357,7 @@ export function HomePage() {
               >
                 Beyond Isfahan
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
-                {"Lina Farzad · Memoir"}
-              </p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>{"Lina Farzad · Memoir"}</p>
             </div>
             <div>
               <Img
@@ -1411,9 +1374,7 @@ export function HomePage() {
               >
                 Brave Little Stories
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
-                Emily Carter · Children’s Book
-              </p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Emily Carter · Children’s Book</p>
             </div>
           </div>
         </div>
