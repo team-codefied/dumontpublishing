@@ -11,14 +11,14 @@ const IMAGES = {
   "books-backdrop": { src: "/home/books-backdrop.webp", width: 1600, height: 1067, sizes: "100vw" },
   "stacked-books": { src: "/home/stacked-books.webp", width: 1800, height: 1200, sizes: "(min-width: 1200px) 1152px, 100vw" },
   "open-book": { src: "/home/open-book.webp", width: 1200, height: 1800, sizes: "(min-width: 1000px) 480px, 100vw" },
-  "cover-a-life-beyond-limits": { src: "/books/a-life-beyond-limits.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
-  "cover-a-thousand-little-moments": { src: "/books/a-thousand-little-moments.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
-  "cover-behind-closed-doors": { src: "/books/behind-closed-doors.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
-  "cover-beyond-the-last-horizon": { src: "/books/beyond-the-last-horizon.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
-  "cover-the-house-beneath-the-silence": { src: "/books/the-house-beneath-the-silence.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
-  "cover-the-kingdom-of-forgotten-stars": { src: "/books/the-kingdom-of-forgotten-stars.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
-  "cover-the-little-fox-and-the-secret-forest": { src: "/books/the-little-fox-and-the-secret-forest.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
-  "cover-the-power-of-starting-again": { src: "/books/the-power-of-starting-again.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-the-last-echo": { src: "/books/the-last-echo.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-the-harbor-murder": { src: "/books/the-harbor-murder.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-the-butterfly-effect": { src: "/books/the-butterfly-effect.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-european-portuguese": { src: "/books/european-portuguese.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-complete-guide-to-bonsai": { src: "/books/complete-guide-to-bonsai.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-echoes-of-home": { src: "/books/echoes-of-home.webp", width: 992, height: 1585, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-beyond-isfahan": { src: "/books/beyond-isfahan.webp", width: 1024, height: 1536, sizes: "(min-width: 900px) 200px, 50vw" },
+  "cover-brave-little-stories": { src: "/books/brave-little-stories.webp", width: 993, height: 1584, sizes: "(min-width: 900px) 200px, 50vw" },
 } as const;
 
 export type ImageName = keyof typeof IMAGES;

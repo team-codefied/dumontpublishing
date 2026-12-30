@@ -62,7 +62,7 @@ export const categories: ServiceCategory[] = [
       "Turn your ideas, experiences, and expertise into structured, engaging manuscripts with professional writing support.",
     included: ["Book Writing", "Ghostwriting"],
     services: ["book-writing-services", "ghostwriting-services"],
-    cover: "a-life-beyond-limits",
+    cover: "beyond-isfahan",
   },
   {
     id: "editing-proofreading",
@@ -72,7 +72,7 @@ export const categories: ServiceCategory[] = [
       "Improve your manuscript’s structure, clarity, grammar, consistency, and readability through professional editorial review.",
     included: ["Developmental Editing", "Copyediting", "Proofreading"],
     services: ["book-editing-proofreading-services"],
-    cover: "behind-closed-doors",
+    cover: "the-harbor-murder",
   },
   {
     id: "book-design-formatting",
@@ -82,7 +82,7 @@ export const categories: ServiceCategory[] = [
       "Give your book a polished visual identity with professionally designed covers and carefully formatted interiors.",
     included: ["Cover Design", "Interior Formatting", "Typesetting"],
     services: ["book-cover-design-services", "book-formatting-typesetting-services"],
-    cover: "the-kingdom-of-forgotten-stars",
+    cover: "the-butterfly-effect",
   },
   {
     id: "publishing-distribution",
@@ -92,7 +92,7 @@ export const categories: ServiceCategory[] = [
       "Prepare your book for publication and explore suitable platforms and distribution channels.",
     included: ["Self-Publishing", "Amazon KDP", "Distribution"],
     services: ["book-publishing-services", "book-distribution-services"],
-    cover: "a-thousand-little-moments",
+    cover: "the-last-echo",
   },
   {
     id: "book-printing",
@@ -102,7 +102,7 @@ export const categories: ServiceCategory[] = [
       "Bring your book into physical form with professionally prepared paperback, hardcover, and illustrated editions.",
     included: ["Paperback", "Hardcover", "Illustrated Books"],
     services: ["book-printing-services"],
-    cover: "the-little-fox-and-the-secret-forest",
+    cover: "brave-little-stories",
   },
   {
     id: "book-marketing-audiobooks",
@@ -112,7 +112,7 @@ export const categories: ServiceCategory[] = [
       "Develop your author presence, promote your published work, and explore audio editions for different audiences.",
     included: ["Book Promotion", "Author Branding", "Audiobook Production"],
     services: ["book-marketing-services", "audiobook-production-publishing"],
-    cover: "beyond-the-last-horizon",
+    cover: "european-portuguese",
   },
 ];
 
@@ -207,7 +207,7 @@ export const services: Service[] = [
       "Can I request revisions during the project?",
     ],
     cta: "Let’s Start Developing Your Book.",
-    cover: "the-power-of-starting-again",
+    cover: "echoes-of-home",
     related: ["ghostwriting-services", "book-editing-proofreading-services"],
   },
   {
@@ -300,7 +300,7 @@ export const services: Service[] = [
       "How many revisions are available?",
     ],
     cta: "Have a Story to Share? Let’s Write It Together.",
-    cover: "a-life-beyond-limits",
+    cover: "beyond-isfahan",
     related: ["book-writing-services", "book-editing-proofreading-services"],
   },
   {
@@ -388,7 +388,7 @@ export const services: Service[] = [
       "Do you provide a sample edit?",
     ],
     cta: "Give Your Manuscript the Professional Attention It Deserves.",
-    cover: "behind-closed-doors",
+    cover: "the-harbor-murder",
     related: ["book-formatting-typesetting-services", "book-cover-design-services"],
   },
   {
@@ -486,7 +486,7 @@ export const services: Service[] = [
       "Will I receive a digital eBook cover?",
     ],
     cta: "Let’s Create a Cover That Represents Your Story.",
-    cover: "the-kingdom-of-forgotten-stars",
+    cover: "the-butterfly-effect",
     related: ["book-printing-services", "book-formatting-typesetting-services"],
   },
   {
@@ -566,7 +566,7 @@ export const services: Service[] = [
       "Can you reformat an existing book?",
     ],
     cta: "Give Your Book a Professional Interior Layout.",
-    cover: "the-house-beneath-the-silence",
+    cover: "complete-guide-to-bonsai",
     related: ["book-cover-design-services", "book-publishing-services"],
   },
   {
@@ -666,7 +666,7 @@ export const services: Service[] = [
       "Do you guarantee acceptance by publishing platforms?",
     ],
     cta: "Take the Next Step Towards Publishing Your Book.",
-    cover: "a-thousand-little-moments",
+    cover: "the-last-echo",
     related: [
       "book-distribution-services",
       "audiobook-production-publishing",
@@ -748,7 +748,7 @@ export const services: Service[] = [
       "Does distribution guarantee physical bookstore placement?",
     ],
     cta: "Help Your Book Reach Its Intended Audience.",
-    cover: "beyond-the-last-horizon",
+    cover: "european-portuguese",
     related: ["book-marketing-services", "book-publishing-services"],
   },
   {
@@ -836,7 +836,7 @@ export const services: Service[] = [
       "Do you provide print-ready file checks?",
     ],
     cta: "Let’s Bring Your Book into Print.",
-    cover: "the-little-fox-and-the-secret-forest",
+    cover: "brave-little-stories",
     related: ["book-publishing-services", "book-distribution-services"],
   },
   {
@@ -932,7 +932,7 @@ export const services: Service[] = [
       "Can you guarantee book sales or reviews?",
     ],
     cta: "Let’s Build a Marketing Strategy for Your Book.",
-    cover: "the-kingdom-of-forgotten-stars",
+    cover: "the-butterfly-effect",
     related: ["book-distribution-services", "audiobook-production-publishing"],
   },
   {
@@ -1015,7 +1015,7 @@ export const services: Service[] = [
       "How long does audiobook production take?",
     ],
     cta: "Give Your Book a Voice.",
-    cover: "beyond-the-last-horizon",
+    cover: "european-portuguese",
     related: ["book-publishing-services", "book-marketing-services"],
   },
 ];

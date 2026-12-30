@@ -21,11 +21,11 @@ export const SERVICE_GROUPS: NavGroup[] = [
     number: "01",
     name: "Writing & Publishing",
     items: [
-      { label: "Book Writing", slug: "book-writing-services", cover: "cover-the-power-of-starting-again" },
+      { label: "Book Writing", slug: "book-writing-services", cover: "cover-echoes-of-home" },
       {
         label: "Book Publishing",
         slug: "book-publishing-services",
-        cover: "cover-a-thousand-little-moments",
+        cover: "cover-the-last-echo",
       },
     ],
   },
@@ -36,7 +36,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
       {
         label: "Editing & Proofreading",
         slug: "book-editing-proofreading-services",
-        cover: "cover-behind-closed-doors",
+        cover: "cover-the-harbor-murder",
       },
     ],
   },
@@ -47,12 +47,12 @@ export const SERVICE_GROUPS: NavGroup[] = [
       {
         label: "Book Cover Design",
         slug: "book-cover-design-services",
-        cover: "cover-the-kingdom-of-forgotten-stars",
+        cover: "cover-the-butterfly-effect",
       },
       {
         label: "Formatting & Typesetting",
         slug: "book-formatting-typesetting-services",
-        cover: "cover-the-house-beneath-the-silence",
+        cover: "cover-complete-guide-to-bonsai",
       },
     ],
   },
@@ -63,7 +63,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
       {
         label: "Book Printing",
         slug: "book-printing-services",
-        cover: "cover-the-little-fox-and-the-secret-forest",
+        cover: "cover-brave-little-stories",
       },
     ],
   },
@@ -71,16 +71,16 @@ export const SERVICE_GROUPS: NavGroup[] = [
     number: "05",
     name: "Marketing & Audio",
     items: [
-      { label: "Book Marketing", slug: "book-marketing-services", cover: "cover-beyond-the-last-horizon" },
+      { label: "Book Marketing", slug: "book-marketing-services", cover: "cover-european-portuguese" },
       {
         label: "Audiobook Production",
         slug: "audiobook-production-publishing",
-        cover: "cover-a-life-beyond-limits",
+        cover: "cover-beyond-isfahan",
       },
       {
         label: "Book Distribution",
         slug: "book-distribution-services",
-        cover: "cover-the-power-of-starting-again",
+        cover: "cover-echoes-of-home",
       },
     ],
   },

@@ -43,7 +43,7 @@ export default function ContactPage() {
               </p>
               <div className="mt-12 hidden w-40 lg:block">
                 <div data-fade data-y="70" className="book-hover">
-                  <Book slug="the-power-of-starting-again" sizes="160px" depth={18} interactive />
+                  <Book slug="echoes-of-home" sizes="160px" depth={18} interactive />
                 </div>
               </div>
             </div>

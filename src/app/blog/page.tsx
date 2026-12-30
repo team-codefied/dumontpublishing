@@ -107,7 +107,7 @@ export default function BlogPage() {
         accent="Deserves to Be Told."
         text={home.finalCta.text}
         cta={home.finalCta.cta}
-        covers={["the-house-beneath-the-silence", "the-little-fox-and-the-secret-forest"]}
+        covers={["complete-guide-to-bonsai", "brave-little-stories"]}
       />
     </>
   );

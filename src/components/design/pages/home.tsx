@@ -1275,8 +1275,8 @@ export function HomePage() {
           >
             <div>
               <Img
-                name="cover-a-thousand-little-moments"
-                alt="Book cover of “A Thousand Little Moments” by Emily Carter — Romance"
+                name="cover-the-last-echo"
+                alt="Book cover of “The Last Echo” by Daniel R. Carmichael — Science Fiction"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1286,14 +1286,14 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                A Thousand Little Moments
+                The Last Echo
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Emily Carter · Romance</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Daniel R. Carmichael · Science Fiction</p>
             </div>
             <div>
               <Img
-                name="cover-behind-closed-doors"
-                alt={"Book cover of “Behind Closed Doors” by Daniel Brooks — Mystery & Thriller"}
+                name="cover-the-harbor-murder"
+                alt={"Book cover of “The Harbor Murder” by Daniel Creed — Mystery"}
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1303,16 +1303,16 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                Behind Closed Doors
+                The Harbor Murder
               </p>
               <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
-                {"Daniel Brooks · Mystery & Thriller"}
+                {"Daniel Creed · Mystery"}
               </p>
             </div>
             <div>
               <Img
-                name="cover-the-kingdom-of-forgotten-stars"
-                alt="Book cover of “The Kingdom of Forgotten Stars” by Olivia Hayes — Fantasy"
+                name="cover-the-butterfly-effect"
+                alt="Book cover of “The Butterfly Effect” by Ella Marlowe — Poetry Collection"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1322,14 +1322,14 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                The Kingdom of Forgotten Stars
+                The Butterfly Effect
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Olivia Hayes · Fantasy</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Ella Marlowe · Poetry Collection</p>
             </div>
             <div>
               <Img
-                name="cover-beyond-the-last-horizon"
-                alt="Book cover of “Beyond the Last Horizon” by Nathan Cole — Science Fiction"
+                name="cover-european-portuguese"
+                alt="Book cover of “European Portuguese B1/B2” by Maria Costa — Language Learning"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1339,14 +1339,14 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                Beyond the Last Horizon
+                European Portuguese B1/B2
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Nathan Cole · Science Fiction</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Maria Costa · Language Learning</p>
             </div>
             <div>
               <Img
-                name="cover-the-house-beneath-the-silence"
-                alt="Book cover of “The House Beneath the Silence” by Rebecca Stone — Horror"
+                name="cover-complete-guide-to-bonsai"
+                alt="Book cover of “The Complete Guide to Bonsai” by Kenji Mori — How-To Guide"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1356,14 +1356,14 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                The House Beneath the Silence
+                The Complete Guide to Bonsai
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Rebecca Stone · Horror</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Kenji Mori · How-To Guide</p>
             </div>
             <div>
               <Img
-                name="cover-the-power-of-starting-again"
-                alt="Book cover of “The Power of Starting Again” by James Bennett — Self-Help"
+                name="cover-echoes-of-home"
+                alt="Book cover of “Echoes of Home” by Lucas Meyer — Historical Fiction"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1373,14 +1373,14 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                The Power of Starting Again
+                Echoes of Home
               </p>
-              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>James Bennett · Self-Help</p>
+              <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>Lucas Meyer · Historical Fiction</p>
             </div>
             <div>
               <Img
-                name="cover-a-life-beyond-limits"
-                alt={"Book cover of “A Life Beyond Limits” by Michael Anderson — Biography & Memoir"}
+                name="cover-beyond-isfahan"
+                alt={"Book cover of “Beyond Isfahan” by Lina Farzad — Memoir"}
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1390,16 +1390,16 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                A Life Beyond Limits
+                Beyond Isfahan
               </p>
               <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
-                {"Michael Anderson · Biography & Memoir"}
+                {"Lina Farzad · Memoir"}
               </p>
             </div>
             <div>
               <Img
-                name="cover-the-little-fox-and-the-secret-forest"
-                alt="Book cover of “The Little Fox and the Secret Forest” by Sophie Miller — Children’s Fiction"
+                name="cover-brave-little-stories"
+                alt="Book cover of “Brave Little Stories” by Emily Carter — Children’s Book"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45)",
                 )}
@@ -1409,10 +1409,10 @@ export function HomePage() {
                   "margin: 20px 0 4px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; color: #fbf7ee",
                 )}
               >
-                The Little Fox and the Secret Forest
+                Brave Little Stories
               </p>
               <p style={css("margin: 0; font-size: 16px; color: #b9b2a3")}>
-                Sophie Miller · Children’s Fiction
+                Emily Carter · Children’s Book
               </p>
             </div>
           </div>

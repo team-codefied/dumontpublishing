@@ -17,7 +17,7 @@ export const metadata: Metadata = pageMetadata({
   path: about.path,
 });
 
-const storyCovers = [getBook("a-life-beyond-limits"), getBook("a-thousand-little-moments")] as const;
+const storyCovers = [getBook("beyond-isfahan"), getBook("the-last-echo")] as const;
 
 export default function AboutPage() {
   return (

@@ -79,7 +79,7 @@ export const extras: Record<string, ServiceExtras> = {
         "Revisions until the manuscript matches your intent.",
       ],
       cta: "Discuss Your Book Idea",
-      covers: ["the-power-of-starting-again", "a-life-beyond-limits", "the-kingdom-of-forgotten-stars"],
+      covers: ["echoes-of-home", "beyond-isfahan", "the-butterfly-effect"],
     },
     band: { title: "Ready to Start Your Manuscript?", cta: "Start Writing With Us" },
     genres: {
@@ -121,7 +121,7 @@ export const extras: Record<string, ServiceExtras> = {
         "A finished manuscript that follows your brief.",
       ],
       cta: "Share Your Book Idea",
-      covers: ["a-life-beyond-limits", "the-power-of-starting-again", "a-thousand-little-moments"],
+      covers: ["beyond-isfahan", "echoes-of-home", "the-last-echo"],
     },
     band: { title: "Have a Story Worth Telling?", cta: "Start Your Ghostwriting Project" },
     audience: {
@@ -177,7 +177,7 @@ export const extras: Record<string, ServiceExtras> = {
         "A manuscript ready for formatting and publishing.",
       ],
       cta: "Get Your Manuscript Reviewed",
-      covers: ["behind-closed-doors", "the-house-beneath-the-silence", "beyond-the-last-horizon"],
+      covers: ["the-harbor-murder", "complete-guide-to-bonsai", "european-portuguese"],
     },
     band: { title: "Ready for a Manuscript You're Proud Of?", cta: "Start Your Edit" },
     audience: {
@@ -233,7 +233,7 @@ export const extras: Record<string, ServiceExtras> = {
         "Revisions guided by your feedback.",
       ],
       cta: "Start Your Cover Design",
-      covers: ["the-kingdom-of-forgotten-stars", "beyond-the-last-horizon", "a-thousand-little-moments"],
+      covers: ["the-butterfly-effect", "european-portuguese", "the-last-echo"],
     },
     band: { title: "Give Your Book the Cover It Deserves", cta: "Request Cover Concepts" },
     audience: {
@@ -289,7 +289,7 @@ export const extras: Record<string, ServiceExtras> = {
         "Files prepared against current platform specifications.",
       ],
       cta: "Get Your Book Formatted",
-      covers: ["the-house-beneath-the-silence", "behind-closed-doors", "the-power-of-starting-again"],
+      covers: ["complete-guide-to-bonsai", "the-harbor-murder", "echoes-of-home"],
     },
     band: { title: "Ready to See Your Book Typeset?", cta: "Start Formatting" },
     audience: {
@@ -341,7 +341,7 @@ export const extras: Record<string, ServiceExtras> = {
         "Follow-up checks once the book is submitted.",
       ],
       cta: "Ask About Publishing",
-      covers: ["a-thousand-little-moments", "a-life-beyond-limits", "the-little-fox-and-the-secret-forest"],
+      covers: ["the-last-echo", "beyond-isfahan", "brave-little-stories"],
     },
     band: { title: "Ready to Publish Your Book?", cta: "Start Publishing" },
     audience: {
@@ -393,7 +393,7 @@ export const extras: Record<string, ServiceExtras> = {
         "Listing and availability checks after setup.",
       ],
       cta: "Discuss Distribution",
-      covers: ["beyond-the-last-horizon", "the-kingdom-of-forgotten-stars", "behind-closed-doors"],
+      covers: ["european-portuguese", "the-butterfly-effect", "the-harbor-murder"],
     },
     band: { title: "Want Your Book in More Places?", cta: "Start Distribution" },
     audience: {
@@ -445,7 +445,7 @@ export const extras: Record<string, ServiceExtras> = {
         "A final quality review before delivery.",
       ],
       cta: "Request a Print Quote",
-      covers: ["the-little-fox-and-the-secret-forest", "a-thousand-little-moments", "the-power-of-starting-again"],
+      covers: ["brave-little-stories", "the-last-echo", "echoes-of-home"],
     },
     band: { title: "Ready to See Your Book in Print?", cta: "Start Printing" },
     audience: {
@@ -496,7 +496,7 @@ export const extras: Record<string, ServiceExtras> = {
         "Ethical review outreach, with no guaranteed outcomes.",
       ],
       cta: "Discuss Your Launch",
-      covers: ["beyond-the-last-horizon", "the-power-of-starting-again", "the-house-beneath-the-silence"],
+      covers: ["european-portuguese", "echoes-of-home", "complete-guide-to-bonsai"],
     },
     band: { title: "Ready to Reach Your Readers?", cta: "Start Marketing" },
     audience: {
@@ -547,7 +547,7 @@ export const extras: Record<string, ServiceExtras> = {
         "Distribution preparation for audiobook platforms.",
       ],
       cta: "Plan Your Audiobook",
-      covers: ["the-little-fox-and-the-secret-forest", "a-life-beyond-limits", "the-kingdom-of-forgotten-stars"],
+      covers: ["brave-little-stories", "beyond-isfahan", "the-butterfly-effect"],
     },
     band: { title: "Ready to Hear Your Book?", cta: "Start Your Audiobook" },
     audience: {

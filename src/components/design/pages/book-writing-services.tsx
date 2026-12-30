@@ -550,8 +550,8 @@ export function BookWritingPage() {
           <div className="covers" style={css("margin-top: 48px")}>
             <div>
               <Img
-                name="cover-a-thousand-little-moments"
-                alt="Book cover of “A Thousand Little Moments”, Romance"
+                name="cover-the-last-echo"
+                alt="Book cover of “The Last Echo”, Science Fiction"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -561,7 +561,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                A Thousand Little Moments
+                The Last Echo
               </p>
               <p
                 style={css(
@@ -573,8 +573,8 @@ export function BookWritingPage() {
             </div>
             <div>
               <Img
-                name="cover-behind-closed-doors"
-                alt={"Book cover of “Behind Closed Doors”, Mystery & Thriller"}
+                name="cover-the-harbor-murder"
+                alt={"Book cover of “The Harbor Murder”, Mystery"}
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -584,7 +584,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                Behind Closed Doors
+                The Harbor Murder
               </p>
               <p
                 style={css(
@@ -596,8 +596,8 @@ export function BookWritingPage() {
             </div>
             <div>
               <Img
-                name="cover-the-kingdom-of-forgotten-stars"
-                alt="Book cover of “The Kingdom of Forgotten Stars”, Fantasy"
+                name="cover-the-butterfly-effect"
+                alt="Book cover of “The Butterfly Effect”, Poetry Collection"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -607,7 +607,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                The Kingdom of Forgotten Stars
+                The Butterfly Effect
               </p>
               <p
                 style={css(
@@ -619,8 +619,8 @@ export function BookWritingPage() {
             </div>
             <div>
               <Img
-                name="cover-beyond-the-last-horizon"
-                alt="Book cover of “Beyond the Last Horizon”, Science Fiction"
+                name="cover-european-portuguese"
+                alt="Book cover of “European Portuguese B1/B2”, Language Learning"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -630,7 +630,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                Beyond the Last Horizon
+                European Portuguese B1/B2
               </p>
               <p
                 style={css(
@@ -642,8 +642,8 @@ export function BookWritingPage() {
             </div>
             <div>
               <Img
-                name="cover-the-house-beneath-the-silence"
-                alt="Book cover of “The House Beneath the Silence”, Horror"
+                name="cover-complete-guide-to-bonsai"
+                alt="Book cover of “The Complete Guide to Bonsai”, How-To Guide"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -653,7 +653,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                The House Beneath the Silence
+                The Complete Guide to Bonsai
               </p>
               <p
                 style={css(
@@ -665,8 +665,8 @@ export function BookWritingPage() {
             </div>
             <div>
               <Img
-                name="cover-the-power-of-starting-again"
-                alt="Book cover of “The Power of Starting Again”, Self-Help"
+                name="cover-echoes-of-home"
+                alt="Book cover of “Echoes of Home”, Historical Fiction"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -676,7 +676,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                The Power of Starting Again
+                Echoes of Home
               </p>
               <p
                 style={css(
@@ -688,8 +688,8 @@ export function BookWritingPage() {
             </div>
             <div>
               <Img
-                name="cover-a-life-beyond-limits"
-                alt={"Book cover of “A Life Beyond Limits”, Biography & Memoir"}
+                name="cover-beyond-isfahan"
+                alt={"Book cover of “Beyond Isfahan”, Memoir"}
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -699,7 +699,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                A Life Beyond Limits
+                Beyond Isfahan
               </p>
               <p
                 style={css(
@@ -711,8 +711,8 @@ export function BookWritingPage() {
             </div>
             <div>
               <Img
-                name="cover-the-little-fox-and-the-secret-forest"
-                alt="Book cover of “The Little Fox and the Secret Forest”, Children’s Fiction"
+                name="cover-brave-little-stories"
+                alt="Book cover of “Brave Little Stories”, Children’s Book"
                 style={css(
                   "display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px; box-shadow: 0 14px 28px rgba(27, 36, 51, 0.26)",
                 )}
@@ -722,7 +722,7 @@ export function BookWritingPage() {
                   "margin: 18px 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.2; color: #1b2433",
                 )}
               >
-                The Little Fox and the Secret Forest
+                Brave Little Stories
               </p>
               <p
                 style={css(

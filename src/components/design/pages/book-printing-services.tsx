@@ -552,7 +552,7 @@ export function BookPrintingPage() {
             >
               <div
                 role="img"
-                aria-label="The full print cover of “The Power of Starting Again” laid flat: back cover, spine and front cover, with the bleed, crop marks and safe margins marked."
+                aria-label="The full print cover of “Echoes of Home” laid flat: back cover, spine and front cover, with the bleed, crop marks and safe margins marked."
                 style={css(
                   "position: relative; height: 300px; overflow: hidden; background: #1b2433; display: flex; align-items: center; justify-content: center",
                 )}
@@ -652,7 +652,7 @@ export function BookPrintingPage() {
                   </div>
                   <div style={css("position: relative; height: 100%; aspect-ratio: 2 / 3")}>
                     <Img
-                      name="cover-the-power-of-starting-again"
+                      name="cover-echoes-of-home"
                       alt=""
                       style={css("display: block; width: 100%; height: 100%; object-fit: cover")}
                     />

@@ -20,7 +20,7 @@ export function CtaBand({
   text,
   cta,
   accent,
-  covers = ["beyond-the-last-horizon", "behind-closed-doors"],
+  covers = ["european-portuguese", "the-harbor-murder"],
 }: CtaBandProps) {
   return (
     <section className="relative overflow-hidden bg-navy text-ivory">
